@@ -1,0 +1,9 @@
+[package]
+name = "cocktail-party"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+hound = "3.5.1"
+rand = "0.8.5"
