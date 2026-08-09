@@ -5,5 +5,7 @@ edition = "2024"
 
 [dependencies]
 clap = { version = "4.4", features = ["derive"] }
+rand = "0.8"
 hound = "3.5.1"
-rand = "0.8.5"
+realfft = "3.3"
+rustfft = "6.1"
